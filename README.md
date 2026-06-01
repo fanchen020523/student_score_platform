@@ -6,7 +6,7 @@
 
 
 
-\[点击访问学生成绩预测与学业风险预警平台](https://studentscoreplatform-nbmek7t8p86jkwujcykpi.streamlit.app/)
+\[点击访问学生成绩预测与学业风险预警平台](https://studentscoreplatform-nbmek7t8p86fjkwujcykpi.streamlit.app/)
 
 
 
@@ -37,6 +37,4 @@
 9\. 页面功能说明
 
 10\. 后续优化方向
-
-
 
