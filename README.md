@@ -1,3 +1,23 @@
+\## 在线访问地址
+
+
+
+本项目已部署到 Streamlit Community Cloud，可通过以下链接访问：
+
+
+
+\[点击访问学生成绩预测与学业风险预警平台](https://studentscoreplatform-nbmek7t8p86jkwujcykpi.streamlit.app/)
+
+
+
+\---
+
+
+
+\## 项目目录
+
+
+
 1\. 项目名称
 
 2\. 项目简介
